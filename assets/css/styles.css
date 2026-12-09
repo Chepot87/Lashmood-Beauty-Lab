@@ -352,3 +352,45 @@ body:has(.compact-main) .footer{margin-top:0}body:has(.compact-main){min-height:
   .service-grid > .service-card::before,.combo::before {display:none}
   .service-grid > .service-card h3::after {background:CanvasText}
 }
+
+/* Booking art responds gently to pointer and keyboard focus. */
+.booking-band--art {
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+}
+.booking-band--art::before {
+  content:"";
+  position:absolute;
+  inset:-35% -8%;
+  z-index:-1;
+  pointer-events:none;
+  background:
+    radial-gradient(ellipse 35% 95% at 84% 36%,rgba(255,248,236,.38),transparent 76%),
+    radial-gradient(ellipse 52% 210% at 102% 124%,
+      transparent 56%,rgba(161,112,88,.20) 56.25%,transparent 56.65%,
+      transparent 64%,rgba(177,131,105,.15) 64.25%,transparent 64.65%,
+      transparent 73%,rgba(177,131,105,.10) 73.25%,transparent 73.65%);
+  transform:translate3d(0,0,0);
+  transition:transform 2.4s ease,opacity 2.4s ease;
+  opacity:.8;
+}
+.booking-band--art:hover::before,
+.booking-band--art:focus-within::before {
+  transform:translate3d(-14px,-5px,0) scale(1.025);
+  opacity:1;
+}
+.booking-band--art .btn {
+  transition:transform .35s ease,box-shadow .35s ease,background .35s ease;
+}
+.booking-band--art .btn:hover,
+.booking-band--art .btn:focus-visible {
+  transform:translateY(-2px);
+  box-shadow:0 7px 18px rgba(75,43,32,.15);
+}
+@media(prefers-reduced-motion:reduce) {
+  .booking-band--art::before,.booking-band--art .btn {transform:none!important;transition:none!important}
+}
+@media(forced-colors:active) {
+  .booking-band--art::before {display:none}
+}
