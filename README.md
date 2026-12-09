@@ -1,5 +1,7 @@
 # Lashmood Beauty Lab - V1.6
 
+**Live website:** [Lashmood Beauty Lab](https://chepot87.github.io/Lashmood-Beauty-Lab/)
+
 Public design preview, built by Norvak Web. Content source: Musa Discovery Research Report (2026-12-08), supplied in chat; not independently verified.
 
 ## Pages
