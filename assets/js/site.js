@@ -77,3 +77,29 @@
   matchMedia('(max-width: 760px)').addEventListener('change', () => setMenu(false));
   apply();
 })();
+
+/* V1.5: transient touch feedback for service cards, without intercepting links. */
+document.querySelectorAll('.feature-card, .service-card, .combo').forEach(card => {
+  let pointerId = null;
+  let releaseTimer;
+  const clear = () => {
+    pointerId = null;
+    clearTimeout(releaseTimer);
+    card.classList.remove('is-touch-active');
+  };
+  card.addEventListener('pointerdown', event => {
+    if (event.pointerType !== 'touch') return;
+    clear();
+    pointerId = event.pointerId;
+    card.classList.add('is-touch-active');
+  }, {passive:true});
+  const release = event => {
+    if (event.pointerId !== pointerId) return;
+    pointerId = null;
+    releaseTimer = setTimeout(clear, 180);
+  };
+  window.addEventListener('pointerup', release, {passive:true});
+  window.addEventListener('pointercancel', event => {
+    if (event.pointerId === pointerId) clear();
+  }, {passive:true});
+});

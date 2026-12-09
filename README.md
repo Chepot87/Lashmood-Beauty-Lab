@@ -1,4 +1,4 @@
-# Lashmood Beauty Lab — V1.2
+# Lashmood Beauty Lab - V1.5
 
 Public design preview, built by Norvak Web. Content source: Musa Discovery Research Report (2026-12-08), supplied in chat; not independently verified.
 
@@ -20,3 +20,5 @@ Spanish-first with persistent English toggle. Shared CSS and JS. Relative links 
 - External DM and portfolio links still require real-device/account verification. Independent Musa audit pending.
 
 V1.4: Subtle reusable CSS atmospheric accents; see docs/V1.4-ATMOSPHERE.md for scope and QA.
+
+V1.5: Soft Glam service-card interaction; see docs/V1.5-SOFT-GLAM.md.

@@ -165,3 +165,112 @@ body:has(.compact-main) .footer{margin-top:0}body:has(.compact-main){min-height:
 @media (forced-colors:active) {
   .atmosphere, .atmosphere-policy .booking-band { background-image: none; }
 }
+
+
+/* V1.5 - Soft Glam: gentle interaction, never an overlay on real work. */
+.feature-card,
+.service-card,
+.combo {
+  border-radius: 10px;
+  position: relative;
+  isolation: isolate;
+  transition: transform .45s cubic-bezier(.2,.7,.25,1),
+    border-color .45s ease, box-shadow .45s ease;
+}
+.feature-card {
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(101,70,60,.035);
+}
+.feature-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 100% 0%, rgba(226,180,171,.34), transparent 66%),
+    radial-gradient(ellipse 95% 110% at 126% -42%,
+      transparent 64%, rgba(191,152,132,.13) 65%, transparent 67%,
+      transparent 72%, rgba(191,152,132,.09) 73%, transparent 75%);
+  opacity: .44;
+  transition: opacity .45s ease;
+}
+.feature-card h3 {
+  position: relative;
+}
+.feature-card h3::after {
+  content: "";
+  display: block;
+  width: 30px;
+  height: 1px;
+  margin-top: 12px;
+  background: #bd9983;
+  transition: width .45s ease, background-color .45s ease;
+}
+.feature-card a {
+  align-self: flex-start;
+  transition: color .35s ease, transform .45s ease;
+}
+.service-card figure {
+  overflow: hidden;
+  border-radius: 4px;
+}
+.service-card figure img {
+  transition: transform .65s cubic-bezier(.2,.7,.25,1);
+}
+.service-card figure figcaption {
+  position: relative;
+  background: inherit;
+}
+.feature-card:focus-within {
+  border-color: #b48b77;
+  box-shadow: 0 10px 25px rgba(101,70,60,.10);
+}
+.feature-card:focus-within::before { opacity: .95; }
+.feature-card:focus-within h3::after { width: 48px; }
+.feature-card a:focus-visible {
+  outline: 2px solid #825b50;
+  outline-offset: 5px;
+  border-radius: 2px;
+}
+@media (hover:hover) and (pointer:fine) {
+  .feature-card:hover {
+    transform: translateY(-5px);
+    border-color: #b99480;
+    box-shadow: 0 14px 32px rgba(101,70,60,.12);
+  }
+  .feature-card:hover::before { opacity: 1; }
+  .feature-card:hover h3::after { width: 48px; background: #a77b65; }
+  .feature-card:hover a { color: #51382f; transform: translateX(3px); }
+  .service-card:hover, .combo:hover {
+    transform: translateY(-2px);
+    border-color: #c5a18e;
+    box-shadow: 0 9px 24px rgba(101,70,60,.07);
+  }
+  .service-card:hover figure img { transform: scale(1.025); }
+}
+@media (hover:none), (pointer:coarse) {
+  .feature-card:active, .service-card:active, .combo:active {
+    border-color: #b99480;
+    box-shadow: 0 4px 15px rgba(101,70,60,.09);
+  }
+  .feature-card:active::before { opacity: 1; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .feature-card, .service-card, .combo,
+  .feature-card a, .service-card figure img { transform: none !important; }
+}
+@media (forced-colors:active) {
+  .feature-card::before { display: none; }
+  .feature-card h3::after { background: CanvasText; }
+}
+
+/* Touch feedback follows the pointer; it never changes card semantics or navigation. */
+.feature-card.is-touch-active,
+.service-card.is-touch-active,
+.combo.is-touch-active {
+  border-color: #b99480;
+  box-shadow: 0 4px 15px rgba(101,70,60,.09);
+}
+.feature-card.is-touch-active::before { opacity: 1; }
