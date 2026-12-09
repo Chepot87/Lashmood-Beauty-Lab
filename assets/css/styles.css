@@ -119,8 +119,8 @@ img{max-width:100%}.work-preview img{display:block;width:100%;height:auto}figure
 .work-preview img{border-radius:5px}
 .service-card figure{margin-bottom:20px}.service-card figure img{aspect-ratio:1.65;object-fit:cover;border-radius:4px}
 .service-card figure figcaption{padding-block:8px 0}
-.compact-main{flex:0}.compact-main .page-intro{padding-bottom:32px}.compact-band{margin-top:0}
-body:has(.compact-main) .footer{margin-top:0}body:has(.compact-main){min-height:0}
+.compact-main .page-intro{padding-bottom:32px}.compact-band{margin-top:0}
+
 @media(max-width:760px){
  .soft-hero{background:linear-gradient(180deg,rgba(251,247,243,.08) 0%,rgba(251,247,243,.78) 28%,rgba(251,247,243,.92) 67%,rgba(251,247,243,.22) 100%),url('../images/hero-abstract.webp') center 42%/cover no-repeat,#edd9cd}
  .soft-hero-inner{min-height:clamp(420px,120vw,520px);justify-content:center;padding-block:72px 45px}
@@ -155,10 +155,7 @@ body:has(.compact-main) .footer{margin-top:0}body:has(.compact-main){min-height:
 .atmosphere-about { --atmosphere-base: #fbf7f3; }
 .atmosphere-contact { --atmosphere-base: #faf5f0; }
 .atmosphere-policy { --atmosphere-base: #fbf7f3; }
-.atmosphere-policy .booking-band {
-  background-color: #f2e4dc;
-  background-image: radial-gradient(ellipse 72% 145% at 103% -32%, rgba(207,161,146,.16), transparent 76%);
-}
+
 @media (max-width:760px) {
   .atmosphere { --atmosphere-size: 145% 100%; }
 }
@@ -394,3 +391,6 @@ body:has(.compact-main) .footer{margin-top:0}body:has(.compact-main){min-height:
 @media(forced-colors:active) {
   .booking-band--art::before {display:none}
 }
+
+/* Every page ends with the same booking band and footer. */
+.site-closing{flex-shrink:0}
