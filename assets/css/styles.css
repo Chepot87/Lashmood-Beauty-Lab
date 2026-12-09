@@ -274,3 +274,36 @@ body:has(.compact-main) .footer{margin-top:0}body:has(.compact-main){min-height:
   box-shadow: 0 4px 15px rgba(101,70,60,.09);
 }
 .feature-card.is-touch-active::before { opacity: 1; }
+
+
+/* V1.6 - Seamless Hero: desktop artwork fades at its own edge. Mobile stays unchanged. */
+@media (min-width:761px) {
+  .soft-hero {
+    position: relative;
+    isolation: isolate;
+    background: var(--paper);
+  }
+  .soft-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 0 auto;
+    width: min(60%, 1080px);
+    z-index: -1;
+    pointer-events: none;
+    background: url('../images/hero-abstract.webp') right top / cover no-repeat;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.035) 10%, rgba(0,0,0,.24) 27%, rgba(0,0,0,.76) 54%, #000 81%);
+    mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.035) 10%, rgba(0,0,0,.24) 27%, rgba(0,0,0,.76) 54%, #000 81%);
+  }
+  .soft-hero-inner {
+    min-height: clamp(420px, 37vw, 560px);
+    padding-block: 42px;
+  }
+}
+@media (min-width:761px) and (max-width:1000px) {
+  .soft-hero::before { width: 59%; }
+  .soft-copy { max-width: 51%; }
+  .soft-copy h1 { font-size: clamp(3.25rem, 6vw, 4.4rem); }
+}
+@media (forced-colors:active) {
+  .soft-hero::before { display: none; }
+}
