@@ -5,6 +5,26 @@
   const language = q('#language'), menu = q('#menu'), nav = q('#navlinks');
   const params = new URLSearchParams(location.search);
   let lang = 'es';
+  const slides = [...all('[data-category]')];
+  let filter = 'all', current = 0;
+  function renderGallery() {
+    if (!slides.length) return;
+    const visible = slides.filter(s => filter === 'all' || s.dataset.category === filter);
+    current = (current + visible.length) % visible.length;
+    slides.forEach(s => s.hidden = s !== visible[current]);
+    q('#gallery-status').textContent = `${current + 1} ${lang === 'es' ? 'de' : 'of'} ${visible.length}`;
+  }
+  all('[data-filter]').forEach(button => button.addEventListener('click', () => {
+    filter = button.dataset.filter; current = 0;
+    all('[data-filter]').forEach(b => b.setAttribute('aria-pressed', String(b === button)));
+    renderGallery();
+  }));
+  function step(delta) { current += delta; renderGallery(); }
+  q('#previous')?.addEventListener('click', () => step(-1));
+  q('#next')?.addEventListener('click', () => step(1));
+  q('#work-gallery')?.addEventListener('keydown', e => {
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); step(e.key === 'ArrowLeft' ? -1 : 1); }
+  });
   try { if (localStorage.getItem('lashmood-language') === 'en') lang = 'en'; } catch {}
   if (['es', 'en'].includes(params.get('lang'))) lang = params.get('lang');
 
@@ -22,6 +42,8 @@
       el.textContent = el.dataset[lang];
     });
     all('[data-aria-en]').forEach(el => el.setAttribute('aria-label', el.getAttribute('data-aria-' + lang)));
+    all('[data-alt-en]').forEach(el => el.alt = el.getAttribute('data-alt-' + lang));
+    renderGallery();
     document.title = document.body.dataset[lang === 'es' ? 'titleEs' : 'titleEn'];
     q('meta[name="description"]').content = document.body.dataset[lang === 'es' ? 'descEs' : 'descEn'];
     language.textContent = lang === 'es' ? 'EN' : 'ES';
