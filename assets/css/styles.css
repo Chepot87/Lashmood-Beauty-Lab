@@ -134,3 +134,34 @@ body:has(.compact-main) .footer{margin-top:0}body:has(.compact-main){min-height:
  .portrait-photo{max-width:340px}
  .compact-main .page-intro{padding-bottom:24px}
 }
+
+
+/* V1.4 - atmospheric accents: decorative only, never behind portfolio results. */
+.atmosphere {
+  --atmosphere-base: #fbf7f3;
+  --atmosphere-position: right top;
+  --atmosphere-size: 100% 100%;
+  background-color: var(--atmosphere-base);
+  background-image:
+    radial-gradient(ellipse 68% 95% at 106% -15%, rgba(206,164,151,.17), transparent 72%),
+    radial-gradient(ellipse 65% 115% at -22% 116%, rgba(226,193,180,.20), transparent 72%),
+    radial-gradient(ellipse 105% 76% at 95% -37%, transparent 65%, rgba(197,156,141,.09) 66%, rgba(197,156,141,.06) 70%, transparent 74%),
+    radial-gradient(ellipse 105% 88% at -40% 138%, transparent 64%, rgba(213,178,163,.09) 65%, rgba(213,178,163,.05) 70%, transparent 75%);
+  background-position: var(--atmosphere-position);
+  background-size: var(--atmosphere-size);
+  background-repeat: no-repeat;
+}
+.home-about.atmosphere { --atmosphere-base: #f5ece5; }
+.atmosphere-about { --atmosphere-base: #fbf7f3; }
+.atmosphere-contact { --atmosphere-base: #faf5f0; }
+.atmosphere-policy { --atmosphere-base: #fbf7f3; }
+.atmosphere-policy .booking-band {
+  background-color: #f2e4dc;
+  background-image: radial-gradient(ellipse 72% 145% at 103% -32%, rgba(207,161,146,.16), transparent 76%);
+}
+@media (max-width:760px) {
+  .atmosphere { --atmosphere-size: 145% 100%; }
+}
+@media (forced-colors:active) {
+  .atmosphere, .atmosphere-policy .booking-band { background-image: none; }
+}

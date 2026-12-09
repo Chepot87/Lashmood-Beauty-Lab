@@ -18,3 +18,5 @@ Spanish-first with persistent English toggle. Shared CSS and JS. Relative links 
 - Mobile menu, escape key, language toggle, internal paths and anchor targets verified.
 - Noindex retained while in design review. Public link is not access-controlled.
 - External DM and portfolio links still require real-device/account verification. Independent Musa audit pending.
+
+V1.4: Subtle reusable CSS atmospheric accents; see docs/V1.4-ATMOSPHERE.md for scope and QA.
