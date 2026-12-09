@@ -1,21 +1,23 @@
-# Lashmood Beauty Lab — multipage base (V1)
+# Lashmood Beauty Lab — V1.1
 
-Unpublished prototype by Norvak Web. Source: Musa Discovery Research Report dated 2026-12-08, supplied in chat. No independent verification claimed.
+Public design preview, built by Norvak Web. Content source: Musa Discovery Research Report (2026-12-08), supplied in chat; not independently verified.
 
 ## Pages
 - index.html — Home
-- servicios.html — 10 reported services, plus retail aftercare
-- galeria.html — six labeled slots, not actual client work
-- dayanara.html — draft artist introduction
-- contacto.html — DM CTA and city only
-- politicas.html — pending appointment terms
+- servicios.html — 10 reported services and brow aftercare
+- galeria.html — Direct link to the artist's published portfolio; authorized gallery photos not yet integrated
+- dayanara.html — Artist introduction
+- contacto.html — Instagram DM and city
+- politicas.html — General appointment information; no invented policies
 
-Shared CSS and JavaScript; Spanish default, English toggle persists via localStorage and URL parameter. Relative links work on GitHub Pages and a local server. Run `python -m http.server 8000` in this folder and open http://localhost:8000.
+Spanish-first with persistent English toggle. Shared CSS and JS. Relative links work on GitHub Pages. The logo is a provisional design concept supplied and approved for integration by Chepo; not verified as the artist's original logo. Transparent PNG cropped to 900 × 365. No client photographs are included.
 
-## Pending approvals
-Official name (Lash Mood Studio / Lash Mood Beauty Studio / Lashmood Beauty Lab), logo, colors and typography, photos and permission, bio and certification details, prices and durations, address/hours/public contact, deposits/cancellation/rescheduling/late/payment/aftercare policies, testimonials with permission, booking tool decision, and Google Business Profile. The historical $75 classic set (March 19, 2026) is not treated as a current price. Seasonal promo excluded until terms and validity confirmed. Do not publish precise coordinates or private address.
+## Pending client decisions (internal only)
+Official business name and brand approval, authorized photos, bio and certification details, prices and durations, hours and public contact/address, appointment policies, testimonials and booking platform. Historical $75 classic set and seasonal promotions are not published. No new services or policies invented. No private address or precise coordinates published.
 
-The service list comes from the report, not independently confirmed as currently available. No fills or removal added. DM is the reported booking flow; verify the external CTA on real devices. GlossGenius/Booksy can be considered after owner approval; no custom scheduler. No Norvak branding on public-facing pages.
-
-## Before launch
-Approve brand and copy; replace placeholders with authorized assets; confirm public details; verify external links and final QA; configure SEO/canonical/OG URLs for final domain; remove noindex only when ready. Do not treat noindex as access control.
+## QA / release
+- V1.1: 60/60 local Chrome layout and content checks (320, 390, 622, 768, 1440 px; six pages; ES/EN).
+- One external Instagram destination per page; no visible pending notices or fake photo placeholders.
+- Mobile menu, escape key, language toggle, internal paths and anchor targets verified.
+- Noindex retained while in design review. Public link is not access-controlled.
+- External DM and portfolio links still require real-device/account verification. Independent Musa audit pending.
