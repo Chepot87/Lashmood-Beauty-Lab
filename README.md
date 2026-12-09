@@ -1,28 +1,39 @@
-# Lashmood Beauty Lab - V1.6
+# Lashmood Beauty Lab — V1.8 clearance
 
 **Live website:** [Lashmood Beauty Lab](https://chepot87.github.io/Lashmood-Beauty-Lab/)
 
-Public design preview, built by Norvak Web. Content source: Musa Discovery Research Report (2026-12-08), supplied in chat; not independently verified.
+Six-page Spanish-first static website with an English toggle, shared CSS/JavaScript, and no framework or production package dependencies. Built by Norvak Web.
 
 ## Pages
-- index.html — Home
-- servicios.html — 10 reported services and brow aftercare
-- galeria.html — Filtered gallery with arrow and keyboard navigation, plus side-by-side result frames
-- dayanara.html — Artist introduction
-- contacto.html — Instagram DM and city
-- politicas.html — General appointment information; no invented policies
 
-Spanish-first with persistent English toggle. Shared CSS and JS. Relative links work on GitHub Pages. The logo is a provisional design concept supplied and approved for integration by Chepo; not verified as the artist's original logo. Transparent PNG cropped to 900 × 365. Only tight work crops are published; recognizable client full-face frames are excluded. Home uses decorative abstract artwork and the selected Dayanara portrait is shared with Conóceme. See docs/V1.3-REFINEMENT.md for source mapping and QA; earlier V1.2 records remain historical.
+- `index.html` — introduction and aligned work previews
+- `servicios.html` — reported lash/brow services, availability by message
+- `galeria.html` — filters, keyboard controls and honest comparison frames
+- `dayanara.html` — artist introduction and user-selected portrait
+- `contacto.html` — appointment/contact information
+- `politicas.html` — before-appointment information, without invented policies
 
-## QA / release
-- V1.3: 60/60 local Chrome layout and content checks (320, 390, 622, 768, 1440 px; six pages; ES/EN).
-- One external Instagram destination per page; no visible pending notices or fake photo placeholders.
-- Mobile menu, escape key, language toggle, internal paths and anchor targets verified.
-- Noindex retained while in design review. Public link is not access-controlled.
-- External DM and portfolio links still require real-device/account verification. Independent Musa audit pending.
+All pages share the same booking band, artwork, gentle interaction and footer, with one external DM destination per page. Noindex is intentional during review. The site is public, not access-controlled.
 
-V1.4: Subtle reusable CSS atmospheric accents; see docs/V1.4-ATMOSPHERE.md for scope and QA.
+## Work and verify
 
-V1.5: Soft Glam service-card interaction; see docs/V1.5-SOFT-GLAM.md.
+Use Python 3.10+ and Node.js. No package installation:
 
-V1.6: Seamless desktop hero; see docs/V1.6-SEAMLESS-HERO.md.
+```sh
+python -m http.server 8765 --bind 127.0.0.1
+python -m unittest discover -s tools -p 'test_*.py' -v
+python tools/run_qa.py
+git diff --check
+```
+
+Open `http://127.0.0.1:8765/`. See [QA scope](docs/QA.md) for offline and browser gates. GitHub Actions checks PRs and pushes to main with read-only permissions; it does not deploy or merge.
+
+Start from current main, use a focused branch, review the diff and QA evidence, then verify publication and synchronize the local checkout. `.editorconfig` and `.gitattributes` define UTF-8/LF formatting. Research, backups and temporary previews are ignored.
+
+## Current state and records
+
+- [Current asset mapping and content decisions](docs/CURRENT-STATE.md)
+- [Clearance scope and validation](docs/CLEARANCE.md)
+- [Historical release records](docs/README.md)
+
+The existing logo/name are the approved experimental concept, not a claim of verified final branding. Owner-image use is authorized by the user's attestation; work uses cropped details rather than recognizable full client faces. No prices, testimonials, hours or policies are invented. Full booking completion, physical-device testing and final business details remain separate checks.

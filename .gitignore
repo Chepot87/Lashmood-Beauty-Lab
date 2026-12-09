@@ -2,3 +2,5 @@ _source-assets/
 _contact-sheet.jpg
 _tools/
 _qa/
+__pycache__/
+*.py[cod]
