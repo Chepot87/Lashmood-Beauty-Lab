@@ -315,3 +315,40 @@ body:has(.compact-main) .footer{margin-top:0}body:has(.compact-main){min-height:
 /* Portfolio previews share one frame; source crops keep the full brow and eye visible. */
 .work-preview{align-items:start}
 .work-preview img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center}
+
+/* Soft decorative curves stay beneath card content and photography. */
+.service-grid > .service-card::before,
+.combo::before {
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  border-radius:inherit;
+  pointer-events:none;
+  background:
+    radial-gradient(ellipse 70% 45% at 108% 4%,rgba(222,177,162,.22),transparent 74%),
+    radial-gradient(ellipse 80% 70% at -20% 105%,rgba(220,184,165,.19),transparent 75%),
+    radial-gradient(ellipse 105% 80% at 125% 110%,
+      transparent 62%,rgba(170,122,96,.16) 62.3%,transparent 62.7%,
+      transparent 69%,rgba(170,122,96,.11) 69.3%,transparent 69.7%,
+      transparent 77%,rgba(170,122,96,.08) 77.3%,transparent 77.7%);
+}
+.service-grid > .service-card:nth-child(2)::before {
+  transform:scaleX(-1);
+}
+.service-grid > .service-card {
+  box-shadow:0 5px 20px rgba(101,70,60,.045);
+}
+.service-grid > .service-card h3::after {
+  content:"";
+  display:block;
+  width:42px;
+  height:1px;
+  margin-top:14px;
+  background:linear-gradient(90deg,#b38a70,rgba(179,138,112,0));
+}
+.combo::before { opacity:.65; }
+@media(forced-colors:active) {
+  .service-grid > .service-card::before,.combo::before {display:none}
+  .service-grid > .service-card h3::after {background:CanvasText}
+}
