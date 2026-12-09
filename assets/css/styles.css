@@ -311,3 +311,7 @@ body:has(.compact-main) .footer{margin-top:0}body:has(.compact-main){min-height:
 /* Keep the complete brow and eye visible in both comparison frames. */
 .comparison{max-width:940px;margin-inline:auto;align-items:start}
 .comparison img{aspect-ratio:580/487;object-fit:contain;height:auto}
+
+/* Portfolio previews share one frame; source crops keep the full brow and eye visible. */
+.work-preview{align-items:start}
+.work-preview img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center}
