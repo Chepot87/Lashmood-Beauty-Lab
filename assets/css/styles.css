@@ -307,3 +307,7 @@ body:has(.compact-main) .footer{margin-top:0}body:has(.compact-main){min-height:
 @media (forced-colors:active) {
   .soft-hero::before { display: none; }
 }
+
+/* Keep the complete brow and eye visible in both comparison frames. */
+.comparison{max-width:940px;margin-inline:auto;align-items:start}
+.comparison img{aspect-ratio:580/487;object-fit:contain;height:auto}
