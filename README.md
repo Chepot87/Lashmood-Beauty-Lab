@@ -10,10 +10,10 @@ Public design preview, built by Norvak Web. Content source: Musa Discovery Resea
 - contacto.html — Instagram DM and city
 - politicas.html — General appointment information; no invented policies
 
-Spanish-first with persistent English toggle. Shared CSS and JS. Relative links work on GitHub Pages. The logo is a provisional design concept supplied and approved for integration by Chepo; not verified as the artist's original logo. Transparent PNG cropped to 900 × 365. Only tight work crops are published; recognizable client full-face frames are excluded. Dayanara appears in a self-demonstration, as process context. See docs/V1.2-ASSETS.md.
+Spanish-first with persistent English toggle. Shared CSS and JS. Relative links work on GitHub Pages. The logo is a provisional design concept supplied and approved for integration by Chepo; not verified as the artist's original logo. Transparent PNG cropped to 900 × 365. Only tight work crops are published; recognizable client full-face frames are excluded. Home uses decorative abstract artwork and the selected Dayanara portrait is shared with Conóceme. See docs/V1.3-REFINEMENT.md for source mapping and QA; earlier V1.2 records remain historical.
 
 ## QA / release
-- V1.2: 60/60 local Chrome layout and content checks (320, 390, 622, 768, 1440 px; six pages; ES/EN).
+- V1.3: 60/60 local Chrome layout and content checks (320, 390, 622, 768, 1440 px; six pages; ES/EN).
 - One external Instagram destination per page; no visible pending notices or fake photo placeholders.
 - Mobile menu, escape key, language toggle, internal paths and anchor targets verified.
 - Noindex retained while in design review. Public link is not access-controlled.

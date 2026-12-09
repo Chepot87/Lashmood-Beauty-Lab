@@ -10,7 +10,8 @@
   function renderGallery() {
     if (!slides.length) return;
     const visible = slides.filter(s => filter === 'all' || s.dataset.category === filter);
-    current = (current + visible.length) % visible.length;
+    if (!visible.length) return;
+    current = ((current % visible.length) + visible.length) % visible.length;
     slides.forEach(s => s.hidden = s !== visible[current]);
     q('#gallery-status').textContent = `${current + 1} ${lang === 'es' ? 'de' : 'of'} ${visible.length}`;
   }
