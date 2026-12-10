@@ -23,9 +23,12 @@
   function step(delta) { current += delta; renderGallery(); }
   q('#previous')?.addEventListener('click', () => step(-1));
   q('#next')?.addEventListener('click', () => step(1));
-  q('#work-gallery')?.addEventListener('keydown', e => {
+  function galleryKey(e) {
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
     if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); step(e.key === 'ArrowLeft' ? -1 : 1); }
-  });
+  }
+  q('#work-gallery')?.addEventListener('keydown', galleryKey);
+  q('.gallery-controls')?.addEventListener('keydown', galleryKey);
   try { if (localStorage.getItem('lashmood-language') === 'en') lang = 'en'; } catch {}
   if (['es', 'en'].includes(params.get('lang'))) lang = params.get('lang');
 

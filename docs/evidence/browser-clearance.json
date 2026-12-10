@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-09",
+  "baseCommit": "c1a9618cdb485c70291b77f2a63d69bebab61cbf",
+  "candidateSourceHashes": {
+    "index.html": "d41321d4b4c72c5944f81186f9784c95dd03f60f01a21bfd8e27b2e5b3792130",
+    "servicios.html": "19920baf56b95331c452d7d4be3f9ca937fd9074add49535ecade1f99804e79c",
+    "galeria.html": "da49e4c52aca4c0acc7ab38dc76cb4e88ed338b1219997b16eb2f313082e9c4e",
+    "dayanara.html": "836c9889619a87e0986810d5c56818bbb01be6f8ec1156c35a4facb22a40e3a9",
+    "contacto.html": "afeb7f1fba9490cee68d83c3bc1f047303093454a1efa5db31e1a89c16354ead",
+    "politicas.html": "e085c0aa1e3cc2c36dbedbf06e379adea72a253ca31d4d43ca7d5f53c8eab7d0",
+    "assets/css/styles.css": "78234098f674da895b1aecf50a157c7ef00a9f0309ba8a611c6a0ed3dd7122c7",
+    "assets/js/site.js": "0ee13576e532826588ac007dfbbc6f417f1ef8f612b93d360e022ed6a5f30073"
+  },
+  "method": "Executed in the connected in-app Chromium browser against the local candidate. Measurements read from the rendered DOM; screenshots reviewed in-session, not stored as image files.",
+  "matrix": {
+    "pages": [
+      "index",
+      "servicios",
+      "galeria",
+      "dayanara",
+      "contacto",
+      "politicas"
+    ],
+    "languages": [
+      "es",
+      "en"
+    ],
+    "widths": [
+      320,
+      390,
+      622,
+      768,
+      1440
+    ],
+    "height": 900,
+    "executedCases": 60,
+    "failures": [],
+    "checks": [
+      "actual viewport width",
+      "document language",
+      "horizontal overflow",
+      "visible image failures",
+      "one external booking link",
+      "favicon declaration",
+      "intentional noindex",
+      "identical closing text in each language"
+    ]
+  },
+  "gallery": {
+    "allSixSlidesLoaded": true,
+    "allAtNativeSizeOrSmaller": true,
+    "desktopMeasurements": [
+      {
+        "asset": "lamination.webp",
+        "natural": [
+          850,
+          540
+        ],
+        "rendered": [
+          629.625,
+          399.984375
+        ]
+      },
+      {
+        "asset": "design-tint.webp",
+        "natural": [
+          810,
+          530
+        ],
+        "rendered": [
+          611.3125,
+          399.984375
+        ]
+      },
+      {
+        "asset": "classic.webp",
+        "natural": [
+          400,
+          250
+        ],
+        "rendered": [
+          400,
+          250
+        ]
+      },
+      {
+        "asset": "volume-3d.webp",
+        "natural": [
+          410,
+          250
+        ],
+        "rendered": [
+          410,
+          250
+        ]
+      },
+      {
+        "asset": "volume-5d.webp",
+        "natural": [
+          245,
+          215
+        ],
+        "rendered": [
+          245,
+          215
+        ]
+      },
+      {
+        "asset": "lamination-detail.webp",
+        "natural": [
+          825,
+          597
+        ],
+        "rendered": [
+          552.75,
+          399.984375
+        ]
+      }
+    ]
+  },
+  "interactions": {
+    "buttonFocusedArrowKeys": "passed including wrap-around",
+    "stageArrowKeys": "passed",
+    "languageToggle": "passed",
+    "translatedSkipFooterHint": "passed",
+    "mobileMenuAndEscape": "passed",
+    "languagePersistenceAcrossRealNavigation": "passed",
+    "contactHeading": "distinct from booking band",
+    "browserErrorLog": []
+  },
+  "baselineComparison": {
+    "width": 1440,
+    "pages": [
+      "index",
+      "servicios",
+      "dayanara"
+    ],
+    "measuredComponents": [
+      "header",
+      "home hero",
+      "home work previews",
+      "service grid",
+      "artist portrait"
+    ],
+    "geometryAndFontFamily": "unchanged for all measured components"
+  },
+  "limitations": [
+    "No physical-device session or completed booking.",
+    "Reduced-motion and forced-color rules reviewed statically; connected browser lacks documented media-emulation controls.",
+    "This is not a comprehensive accessibility certification."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "site_host": "chepot87.github.io",
+  "site_prefix": "/Lashmood-Beauty-Lab/",
+  "required_pages": [
+    "index.html",
+    "servicios.html",
+    "galeria.html",
+    "dayanara.html",
+    "contacto.html",
+    "politicas.html"
+  ],
+  "forbidden_links": [
+    "https://chepot87.github.io/Norvak-Links/",
+    "https://chepot87.github.io/Norvaklinktree/"
+  ]
+}

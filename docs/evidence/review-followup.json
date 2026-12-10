@@ -1,0 +1,784 @@
+{
+  "date": "2026-12-09",
+  "reviewedBase": "8697cb60c7a76b360ca996d2607b264d2bfddbd2",
+  "sourceHashes": {
+    "index.html": "43ed7545ac90ff00c84582dc93cf04d3fa63b9e2c053f28b35b47c0f477155db",
+    "servicios.html": "19920baf56b95331c452d7d4be3f9ca937fd9074add49535ecade1f99804e79c",
+    "galeria.html": "da49e4c52aca4c0acc7ab38dc76cb4e88ed338b1219997b16eb2f313082e9c4e",
+    "dayanara.html": "836c9889619a87e0986810d5c56818bbb01be6f8ec1156c35a4facb22a40e3a9",
+    "contacto.html": "e49ad0ab425274ad719edafc527cd3db89fee3795001d7aab418bfe9e18cf5d7",
+    "politicas.html": "e085c0aa1e3cc2c36dbedbf06e379adea72a253ca31d4d43ca7d5f53c8eab7d0",
+    "assets/css/styles.css": "78234098f674da895b1aecf50a157c7ef00a9f0309ba8a611c6a0ed3dd7122c7",
+    "assets/js/site.js": "0ee13576e532826588ac007dfbbc6f417f1ef8f612b93d360e022ed6a5f30073"
+  },
+  "method": "New connected Chromium execution against the local follow-up candidate. Case results transcribed from rendered DOM observations. Screenshots reviewed in-session, not saved. Original browser-clearance.json remains evidence for its original hashes only.",
+  "checkerSelfTests": {
+    "passed": 43,
+    "shared": 33,
+    "project": 10,
+    "meaning": "Synthetic fixtures validate checker behavior, not rendered website interactions."
+  },
+  "offlineSite": {
+    "pages": 6,
+    "localReferences": 111,
+    "uniqueImages": 15,
+    "errors": []
+  },
+  "browser": {
+    "cases": [
+      {
+        "page": "index",
+        "width": 320,
+        "height": 900,
+        "expectedLanguage": "es",
+        "actualLanguage": "es",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "servicios",
+        "width": 320,
+        "height": 900,
+        "expectedLanguage": "es",
+        "actualLanguage": "es",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "galeria",
+        "width": 320,
+        "height": 900,
+        "expectedLanguage": "es",
+        "actualLanguage": "es",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "dayanara",
+        "width": 320,
+        "height": 900,
+        "expectedLanguage": "es",
+        "actualLanguage": "es",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "contacto",
+        "width": 320,
+        "height": 900,
+        "expectedLanguage": "es",
+        "actualLanguage": "es",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "politicas",
+        "width": 320,
+        "height": 900,
+        "expectedLanguage": "es",
+        "actualLanguage": "es",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "index",
+        "width": 320,
+        "height": 900,
+        "expectedLanguage": "en",
+        "actualLanguage": "en",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "servicios",
+        "width": 320,
+        "height": 900,
+        "expectedLanguage": "en",
+        "actualLanguage": "en",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "galeria",
+        "width": 320,
+        "height": 900,
+        "expectedLanguage": "en",
+        "actualLanguage": "en",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "dayanara",
+        "width": 320,
+        "height": 900,
+        "expectedLanguage": "en",
+        "actualLanguage": "en",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "contacto",
+        "width": 320,
+        "height": 900,
+        "expectedLanguage": "en",
+        "actualLanguage": "en",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "politicas",
+        "width": 320,
+        "height": 900,
+        "expectedLanguage": "en",
+        "actualLanguage": "en",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "index",
+        "width": 390,
+        "height": 900,
+        "expectedLanguage": "es",
+        "actualLanguage": "es",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "servicios",
+        "width": 390,
+        "height": 900,
+        "expectedLanguage": "es",
+        "actualLanguage": "es",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "galeria",
+        "width": 390,
+        "height": 900,
+        "expectedLanguage": "es",
+        "actualLanguage": "es",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "dayanara",
+        "width": 390,
+        "height": 900,
+        "expectedLanguage": "es",
+        "actualLanguage": "es",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "contacto",
+        "width": 390,
+        "height": 900,
+        "expectedLanguage": "es",
+        "actualLanguage": "es",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "politicas",
+        "width": 390,
+        "height": 900,
+        "expectedLanguage": "es",
+        "actualLanguage": "es",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "index",
+        "width": 390,
+        "height": 900,
+        "expectedLanguage": "en",
+        "actualLanguage": "en",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "servicios",
+        "width": 390,
+        "height": 900,
+        "expectedLanguage": "en",
+        "actualLanguage": "en",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "galeria",
+        "width": 390,
+        "height": 900,
+        "expectedLanguage": "en",
+        "actualLanguage": "en",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "dayanara",
+        "width": 390,
+        "height": 900,
+        "expectedLanguage": "en",
+        "actualLanguage": "en",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "contacto",
+        "width": 390,
+        "height": 900,
+        "expectedLanguage": "en",
+        "actualLanguage": "en",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "politicas",
+        "width": 390,
+        "height": 900,
+        "expectedLanguage": "en",
+        "actualLanguage": "en",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "index",
+        "width": 622,
+        "height": 900,
+        "expectedLanguage": "es",
+        "actualLanguage": "es",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "servicios",
+        "width": 622,
+        "height": 900,
+        "expectedLanguage": "es",
+        "actualLanguage": "es",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "galeria",
+        "width": 622,
+        "height": 900,
+        "expectedLanguage": "es",
+        "actualLanguage": "es",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "dayanara",
+        "width": 622,
+        "height": 900,
+        "expectedLanguage": "es",
+        "actualLanguage": "es",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "contacto",
+        "width": 622,
+        "height": 900,
+        "expectedLanguage": "es",
+        "actualLanguage": "es",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "politicas",
+        "width": 622,
+        "height": 900,
+        "expectedLanguage": "es",
+        "actualLanguage": "es",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "index",
+        "width": 622,
+        "height": 900,
+        "expectedLanguage": "en",
+        "actualLanguage": "en",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "servicios",
+        "width": 622,
+        "height": 900,
+        "expectedLanguage": "en",
+        "actualLanguage": "en",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "galeria",
+        "width": 622,
+        "height": 900,
+        "expectedLanguage": "en",
+        "actualLanguage": "en",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "dayanara",
+        "width": 622,
+        "height": 900,
+        "expectedLanguage": "en",
+        "actualLanguage": "en",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "contacto",
+        "width": 622,
+        "height": 900,
+        "expectedLanguage": "en",
+        "actualLanguage": "en",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "politicas",
+        "width": 622,
+        "height": 900,
+        "expectedLanguage": "en",
+        "actualLanguage": "en",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "index",
+        "width": 768,
+        "height": 900,
+        "expectedLanguage": "es",
+        "actualLanguage": "es",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "servicios",
+        "width": 768,
+        "height": 900,
+        "expectedLanguage": "es",
+        "actualLanguage": "es",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "galeria",
+        "width": 768,
+        "height": 900,
+        "expectedLanguage": "es",
+        "actualLanguage": "es",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "dayanara",
+        "width": 768,
+        "height": 900,
+        "expectedLanguage": "es",
+        "actualLanguage": "es",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "contacto",
+        "width": 768,
+        "height": 900,
+        "expectedLanguage": "es",
+        "actualLanguage": "es",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "politicas",
+        "width": 768,
+        "height": 900,
+        "expectedLanguage": "es",
+        "actualLanguage": "es",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "index",
+        "width": 768,
+        "height": 900,
+        "expectedLanguage": "en",
+        "actualLanguage": "en",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "servicios",
+        "width": 768,
+        "height": 900,
+        "expectedLanguage": "en",
+        "actualLanguage": "en",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "galeria",
+        "width": 768,
+        "height": 900,
+        "expectedLanguage": "en",
+        "actualLanguage": "en",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "dayanara",
+        "width": 768,
+        "height": 900,
+        "expectedLanguage": "en",
+        "actualLanguage": "en",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "contacto",
+        "width": 768,
+        "height": 900,
+        "expectedLanguage": "en",
+        "actualLanguage": "en",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "politicas",
+        "width": 768,
+        "height": 900,
+        "expectedLanguage": "en",
+        "actualLanguage": "en",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "index",
+        "width": 1440,
+        "height": 900,
+        "expectedLanguage": "es",
+        "actualLanguage": "es",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "servicios",
+        "width": 1440,
+        "height": 900,
+        "expectedLanguage": "es",
+        "actualLanguage": "es",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "galeria",
+        "width": 1440,
+        "height": 900,
+        "expectedLanguage": "es",
+        "actualLanguage": "es",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "dayanara",
+        "width": 1440,
+        "height": 900,
+        "expectedLanguage": "es",
+        "actualLanguage": "es",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "contacto",
+        "width": 1440,
+        "height": 900,
+        "expectedLanguage": "es",
+        "actualLanguage": "es",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "politicas",
+        "width": 1440,
+        "height": 900,
+        "expectedLanguage": "es",
+        "actualLanguage": "es",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "index",
+        "width": 1440,
+        "height": 900,
+        "expectedLanguage": "en",
+        "actualLanguage": "en",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "servicios",
+        "width": 1440,
+        "height": 900,
+        "expectedLanguage": "en",
+        "actualLanguage": "en",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "galeria",
+        "width": 1440,
+        "height": 900,
+        "expectedLanguage": "en",
+        "actualLanguage": "en",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "dayanara",
+        "width": 1440,
+        "height": 900,
+        "expectedLanguage": "en",
+        "actualLanguage": "en",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "contacto",
+        "width": 1440,
+        "height": 900,
+        "expectedLanguage": "en",
+        "actualLanguage": "en",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      },
+      {
+        "page": "politicas",
+        "width": 1440,
+        "height": 900,
+        "expectedLanguage": "en",
+        "actualLanguage": "en",
+        "overflow": false,
+        "brokenVisibleImages": 0,
+        "pendingEagerImages": 0,
+        "distinctExternalDestinations": 1
+      }
+    ],
+    "failures": [],
+    "identicalClosingInEachLanguage": true,
+    "faviconAndNoindexAllCases": true
+  },
+  "interactions": {
+    "mobileMenuOpen": true,
+    "escapeClosesMenu": true,
+    "languageToggle": true,
+    "languagePreservedOnGalleryNavigation": true,
+    "contactLinkSameBookingDestination": true,
+    "controlArrowKey": true,
+    "stageArrowKey": true,
+    "allSixGallerySlides": true,
+    "wrapAround": true,
+    "filters": {
+      "all": 6,
+      "brows": 3,
+      "lashes": 3
+    },
+    "browserErrors": []
+  },
+  "galleryMeasurements": [
+    {
+      "asset": "lamination.webp",
+      "natural": [
+        850,
+        540
+      ],
+      "rendered": [
+        629.625,
+        399.984375
+      ]
+    },
+    {
+      "asset": "design-tint.webp",
+      "natural": [
+        810,
+        530
+      ],
+      "rendered": [
+        611.3125,
+        399.984375
+      ]
+    },
+    {
+      "asset": "classic.webp",
+      "natural": [
+        400,
+        250
+      ],
+      "rendered": [
+        400,
+        250
+      ]
+    },
+    {
+      "asset": "volume-3d.webp",
+      "natural": [
+        410,
+        250
+      ],
+      "rendered": [
+        410,
+        250
+      ]
+    },
+    {
+      "asset": "volume-5d.webp",
+      "natural": [
+        245,
+        215
+      ],
+      "rendered": [
+        245,
+        215
+      ]
+    },
+    {
+      "asset": "lamination-detail.webp",
+      "natural": [
+        825,
+        597
+      ],
+      "rendered": [
+        552.75,
+        399.984375
+      ]
+    }
+  ],
+  "limitations": [
+    "No physical-device session, completed booking, screen-reader assessment or media-preference emulation.",
+    "Musa independently audited the original candidate; these small follow-ups were verified by Codex.",
+    "No client consent document was supplied; localized work close-ups are not a claim of verified anonymity or permission."
+  ]
+}
