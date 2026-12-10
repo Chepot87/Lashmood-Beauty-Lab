@@ -39,6 +39,18 @@ class ReleaseChecks(unittest.TestCase):
         self.write("index.html", self.page + '<a href="https://example.com">Other</a>')
         self.assertTrue(any("one external" in e for e in self.errors()))
 
+    def test_repeated_booking_destination_allowed(self):
+        self.write("index.html", self.page + '<a href="https://ig.me/m/lashmood_beauty_lab">Instagram</a>')
+        self.assertEqual(self.errors(), [])
+
+    def test_missing_booking_destination(self):
+        self.write("index.html", self.page.replace('href="https://ig.me/m/lashmood_beauty_lab"', 'href="#main"'))
+        self.assertTrue(any("one external" in e for e in self.errors()))
+
+    def test_repeated_destination_still_requires_noopener(self):
+        self.write("index.html", self.page + '<a href="https://ig.me/m/lashmood_beauty_lab" target="_blank">Instagram</a>')
+        self.assertTrue(any("noopener" in e for e in self.errors()))
+
     def test_icon_removed(self):
         self.write("index.html", self.page.replace('<link rel="icon" href="logo.png">', ""))
         self.assertTrue(any("favicon" in e for e in self.errors()))

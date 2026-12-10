@@ -43,7 +43,7 @@ def release_checks(root, pages):
         if not parsed.icon:
             errors.append(f"{page}: missing favicon declaration")
         expected = "https://ig.me/m/lashmood_beauty_lab"
-        if [a["href"] for a in parsed.external_links] != [expected]:
+        if {a["href"] for a in parsed.external_links} != {expected}:
             errors.append(f"{page}: expected one external booking destination")
         for a in parsed.external_links:
             if a.get("target") == "_blank" and "noopener" not in a.get("rel", ""):

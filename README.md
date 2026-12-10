@@ -23,6 +23,7 @@ Use Python 3.10+ and Node.js. No package installation:
 python -m http.server 8765 --bind 127.0.0.1
 python -m unittest discover -s tools -p 'test_*.py' -v
 python tools/run_qa.py
+node --check assets/js/site.js
 git diff --check
 ```
 

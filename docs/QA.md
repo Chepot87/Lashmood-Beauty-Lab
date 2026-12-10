@@ -5,12 +5,13 @@ Run from the repository root with Python 3.10+ and Node.js; no package installat
 ```sh
 python -m unittest discover -s tools -p 'test_*.py' -v
 python tools/run_qa.py
+node --check assets/js/site.js
 git diff --check
 ```
 
 `tools/norvak_qa.py` and its 33 existing self-tests come from Norvak Web V3's offline Norvak QA v1.1 pilot. They check required pages, HTML/CSS references, anchors, duplicate IDs, social-image references when present and discovered JavaScript syntax. Those tests validate the checker, not 33 extra browser cases. `tools/norvak-qa.json` adapts the profile without imposing Norvak portfolio branding on a client site.
 
-`tools/run_qa.py` adds identical closing markup, intentional noindex, favicon, one external DM destination per page, image alt text/dimensions/language descriptions, safe new-tab links and duplicate image hashes. Ignored `_qa`, `_tools`, `_source-assets` folders are local research/backups and excluded from deployment-source checks.
+`tools/run_qa.py` adds identical closing markup, intentional noindex, favicon, one distinct external DM destination per page (repeated links to that same destination are allowed), image alt text/dimensions/language descriptions, safe new-tab links and duplicate image hashes. Ignored `_qa`, `_tools`, `_source-assets` folders are local research/backups and excluded from deployment-source checks.
 
 GitHub Actions uses read-only permissions on pull requests, pushes to main and manual dispatch. It does not deploy, merge or contact clients. Branch protection is a separate setting.
 

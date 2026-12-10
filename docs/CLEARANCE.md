@@ -15,11 +15,11 @@ Base: `c1a9618cdb485c70291b77f2a63d69bebab61cbf`. Scope: Lashmood only. Prepared
 
 ## Validation
 
-Candidate checks completed: Norvak QA reports 6 pages, 111 local references, one distinct external destination, one JavaScript file and no findings; all 40 tests pass (33 shared-checker tests plus 7 release-invariant regressions). All 15 existing images are retained without content changes. CSS shrank from 20,001 bytes; final byte counts are recorded in the PR.
+Candidate checks completed: Norvak QA reports 6 pages, 111 local references, one distinct external destination, one JavaScript file and no findings; all 40 checker self-tests passed on the initial candidate (33 shared-checker tests plus 7 project-checker regressions, using synthetic fixtures; these are not browser or site interaction tests). All 15 existing images are retained without content changes. CSS shrank from 20,001 bytes; final byte counts are recorded in the PR.
 
 The new browser run executed all 60 viewport/page/language cases with zero failures. Every gallery slide loaded without enlargement, keyboard arrows work from both stage and controls, and mobile menu/Escape and language persistence passed. Measured desktop geometry/fonts of the existing Home/Services/About components match the base. Browser error log is empty.
 
-See [browser evidence](evidence/browser-clearance.json) for source hashes, exact scope and measurements, and [production manifest](evidence/production-sha256.json) for the 23 production files. Screenshots were reviewed in-session; no screenshot files or full accessibility certification are claimed. Media preferences were reviewed statically, not emulated. Publication and independent review are separate gates.
+See [browser evidence](evidence/browser-clearance.json) for source hashes, exact scope and measurements, and [production manifest](evidence/production-sha256.json) for the 23 production files. Screenshots were reviewed in-session; no screenshot files or full accessibility certification are claimed. Media preferences were reviewed statically, not emulated. Publication and independent review are separate gates. See [independent review closure](REVIEW-CLOSURE.md) for the subsequent audit and follow-up checks.
 
 ## Boundaries
 
